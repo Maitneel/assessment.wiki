@@ -6,4 +6,4 @@
 Chorome でしか動きません。
 
 ### 診断結果
-[こちら]（Results）
+[こちら](Results)
